@@ -1,0 +1,34 @@
+{
+  "_description": "Representative magic items by theme and rarity. Use the Random Magic Items tables in DMG Ch. 7 for full lists.",
+  "_source": "DMG 2024 Ch. 7 - Random Magic Items + Magic Items A-Z",
+  "themes": {
+    "arcana": {
+      "common":    ["Bead of Nourishment", "Bead of Refreshment", "Candle of the Deep", "Cloak of Billowing", "Cloak of Many Fashions", "Dark Shard Amulet", "Enduring Spellbook", "Ersatz Eye", "Hat of Vermin", "Hat of Wizardry", "Horn of Silent Alarm", "Instrument of Illusions", "Lock of Trickery", "Mystery Key", "Orb of Direction", "Orb of Time", "Pole of Angling", "Pole of Collapsing", "Rope of Mending", "Ruby of the War Mage", "Tankard of Sobriety", "Unbreakable Arrow", "Wand of Pyrotechnics", "Wand of Smiles"],
+      "uncommon":  ["Alchemy Jug", "Bag of Holding", "Cloak of Protection", "Driftglobe", "Goggles of Night", "Hat of Disguise", "Headband of Intellect", "Pearl of Power", "Robe of Useful Items", "Wand of Magic Detection", "Wand of Magic Missiles", "Wand of Secrets", "Wand of the War Mage +1"],
+      "rare":      ["Bag of Beans", "Bottled Breath", "Carpet of Flying", "Cloak of Displacement", "Cloak of the Bat", "Crystal Ball", "Helm of Telepathy", "Necklace of Fireballs", "Robe of Eyes", "Robe of Scintillating Colors", "Wand of Fireballs", "Wand of Lightning Bolts"],
+      "very_rare": ["Amulet of the Planes", "Cape of the Mountebank", "Crystal Ball of Mind Reading", "Manual of Quickness of Action", "Mantle of Spell Resistance", "Robe of Stars", "Tome of Clear Thought", "Wand of the War Mage +3"],
+      "legendary": ["Apparatus of Kwalish", "Cloak of Invisibility", "Mirror of Life Trapping", "Sphere of Annihilation", "Talisman of the Sphere", "Tome of the Stilled Tongue"]
+    },
+    "armaments": {
+      "common":    ["Walloping Ammunition", "Moon-Touched Sword", "+1 Ammunition"],
+      "uncommon":  ["Adamantine Armor", "Adamantine Weapon", "+1 Weapon", "+1 Shield", "Battle-Forged Plate", "Mariner's Armor", "Mithral Armor", "Stone of Good Luck", "Sword of Vengeance", "Weapon of Warning"],
+      "rare":      ["+2 Weapon", "+1 Armor", "Armor of Resistance", "Berserker Axe", "Dragon Slayer", "Flame Tongue", "Frost Brand", "Giant Slayer", "Sun Blade", "Sword of Life Stealing", "Sword of Wounding"],
+      "very_rare": ["+3 Weapon", "+2 Armor", "Animated Shield", "Dragon Scale Mail", "Holy Avenger", "Vorpal Sword"],
+      "legendary": ["+3 Armor", "Hammer of Thunderbolts", "Luck Blade", "Sword of Kas", "Defender", "Scimitar of Speed"]
+    },
+    "implements": {
+      "common":    ["Charlatan's Die", "Cloak of Many Fashions", "Clothes of Mending", "Heward's Handy Spice Pouch", "Mystery Key", "Orb of Direction", "Pole of Angling", "Pole of Collapsing", "Smoldering Armor", "Veteran's Cane"],
+      "uncommon":  ["Bag of Holding", "Boots of Elvenkind", "Boots of Striding and Springing", "Boots of the Winterlands", "Bracers of Archery", "Brooch of Shielding", "Cape of Anonymity", "Eyes of Charming", "Eyes of the Eagle", "Gauntlets of Ogre Power", "Gloves of Missile Snaring", "Gloves of Swimming and Climbing", "Goggles of Night", "Lantern of Revealing", "Periapt of Wound Closure", "Pipes of Haunting"],
+      "rare":      ["Bag of Tricks", "Boots of Levitation", "Boots of Speed", "Cape of the Mountebank", "Cloak of Displacement", "Dimensional Shackles", "Folding Boat", "Helm of Comprehending Languages", "Heward's Handy Haversack", "Instrument of the Bards", "Mantle of Spell Resistance", "Portable Hole", "Quiver of Ehlonna", "Slippers of Spider Climbing"],
+      "very_rare": ["Belt of Stone Giant Strength", "Belt of Fire Giant Strength", "Cloak of Arachnida", "Manual of Bodily Health", "Manual of Gainful Exercise", "Manual of Quickness of Action", "Robe of Stars"],
+      "legendary": ["Boots of Levitation", "Cloak of Invisibility", "Iron Flask", "Plate Armor of Etherealness", "Ring of Three Wishes", "Sovereign Glue"]
+    },
+    "relics": {
+      "common":    ["Censer of Controlling Air Elementals", "Holy Symbol of Awe", "Spellwrought Tattoo", "Pole of Angling"],
+      "uncommon":  ["Cloak of Protection", "Driftglobe", "Holy Avenger Charm", "Necklace of Prayer Beads", "Periapt of Wound Closure", "Saddle of the Cavalier", "Sentinel Shield"],
+      "rare":      ["Beads of Force", "Cauldron of Rebirth", "Mace of Disruption", "Mace of Smiting", "Periapt of Proof Against Poison", "Periapt of Health", "Spirit Board", "Staff of Healing"],
+      "very_rare": ["Cauldron of Rebirth", "Manual of Bodily Health", "Potion of Vitality", "Rod of Alertness", "Spirit Board", "Staff of Striking", "Tome of Understanding"],
+      "legendary": ["Hammer of Thunderbolts", "Holy Avenger", "Rod of Resurrection", "Talisman of Pure Good", "Talisman of Ultimate Evil"]
+    }
+  }
+}
